@@ -1,0 +1,5 @@
+[core]
+    remote = dagshub
+['remote "dagshub"']
+    url = https://dagshub.com/FatihaIdder/examen-dvc
+    password = e7559012f75ac58452bc76b16b286217f8d36d21

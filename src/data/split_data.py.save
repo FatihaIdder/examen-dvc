@@ -1,0 +1,23 @@
+import pandas as pd
+from sklearn.model_selection import train_test_split
+
+# Charger les données
+data = pd.read_csv("data/raw/raw.csv")
+
+# Séparer features (X) et cible (y)
+X = data.iloc[:, :-1]  # Toutes les colonnes sauf la dernière
+y = data.iloc[:, -1]   # Dernière colonne : silica_concentrate
+
+# Split en train/test (80/20)
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42
+)
+
+# Sauvegarder les datasets
+X_train.to_csv("../../data/processed/X_train.csv", index=False)
+X_test.to_csv("../../data/processed/X_test.csv", index=False)
+y_train.to_csv("../../data/processed/y_train.csv", index=False, header=["silica_concentrate"])
+y_test.to_csv("../../data/processed/y_test.csv", index=False, header=["silica_concentrate"])
+
+print("Split terminé. Fichiers sauvegardés dans data/processed/")
+
