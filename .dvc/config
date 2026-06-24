@@ -1,0 +1,4 @@
+[core]
+    remote = dagshub
+['remote "dagshub"']
+    url = https://e69ed2f08164d94d1c64da8c9d7c89cd27fcde11@dagshub.com/FatihaIdder/examen-dvc.dvc
